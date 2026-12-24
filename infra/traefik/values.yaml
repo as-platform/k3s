@@ -1,4 +1,9 @@
 traefik:
+  ports:
+    websecure:
+      transport:
+        respondingTimeouts:
+          readTimeout: 3600s
   metrics:
     prometheus:
       service:
