@@ -70,6 +70,7 @@ spec:
           volumeMounts:
             - name: data
               mountPath: /var/lib/postgresql
+              subPath: pg19
   volumeClaimTemplates:
     - metadata:
         name: data
