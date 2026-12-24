@@ -1,6 +1,9 @@
 name: security
 
 on:
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -9,6 +12,8 @@ permissions:
 jobs:
   security:
     uses: as-platform/security-pipeline/.github/workflows/security-pipeline.yml@main
+    with:
+      raise-failure: true
     secrets:
       zot-user: ${{ secrets.ZOT_USER }}
       zot-password: ${{ secrets.ZOT_PASSWORD }}
