@@ -1,6 +1,6 @@
 image:
   repository: zot.homelab/apps/backstage
-  tag: "sha-1c8608b"
+  tag: "sha-2485797"
 
 host: backstage.homelab
 clusterIssuer: homelab-ca
